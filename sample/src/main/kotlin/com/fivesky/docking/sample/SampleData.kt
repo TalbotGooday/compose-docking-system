@@ -79,7 +79,7 @@ val sampleFiles = listOf(
         }
 
         dependencies {
-            implementation("com.fivesky.docking:docking:0.1.0")
+            implementation("com.github.TalbotGooday:compose-docking-system:1.0.0")
             implementation(compose.desktop.currentOs)
         }
 

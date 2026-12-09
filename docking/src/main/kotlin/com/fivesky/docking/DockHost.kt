@@ -41,8 +41,8 @@ import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.KeyboardArrowLeft
-import androidx.compose.material.icons.filled.KeyboardArrowRight
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.MoreHoriz
 import androidx.compose.material.icons.filled.MoreVert
@@ -476,14 +476,14 @@ private fun DockDropAreaOverlay(area: DockDropArea, drag: DockDrag, toDp: (Float
 @Composable
 private fun DockCollapseButton(side: DockSide, collapsed: Boolean, onClick: () -> Unit) {
     val away = when (side) {
-        DockSide.LEFT -> Icons.Filled.KeyboardArrowLeft
-        DockSide.RIGHT -> Icons.Filled.KeyboardArrowRight
+        DockSide.LEFT -> Icons.AutoMirrored.Filled.KeyboardArrowLeft
+        DockSide.RIGHT -> Icons.AutoMirrored.Filled.KeyboardArrowRight
         DockSide.TOP -> Icons.Filled.KeyboardArrowUp
         DockSide.BOTTOM, DockSide.CENTER -> Icons.Filled.KeyboardArrowDown
     }
     val back = when (side) {
-        DockSide.LEFT -> Icons.Filled.KeyboardArrowRight
-        DockSide.RIGHT -> Icons.Filled.KeyboardArrowLeft
+        DockSide.LEFT -> Icons.AutoMirrored.Filled.KeyboardArrowRight
+        DockSide.RIGHT -> Icons.AutoMirrored.Filled.KeyboardArrowLeft
         DockSide.TOP -> Icons.Filled.KeyboardArrowDown
         DockSide.BOTTOM, DockSide.CENTER -> Icons.Filled.KeyboardArrowUp
     }

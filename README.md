@@ -28,21 +28,29 @@ Requirements: Kotlin 2.1+, Compose Multiplatform 1.7+ (desktop), JDK 17.
 
 ### Via JitPack
 
+Add the JitPack repository in `settings.gradle.kts`:
+
 ```kotlin
-// settings.gradle.kts
 dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         mavenCentral()
         google()
-        maven("https://jitpack.io")
+        maven { url = uri("https://jitpack.io") }
     }
 }
+```
 
-// build.gradle.kts
+Then the dependency in the module's `build.gradle.kts`:
+
+```kotlin
 dependencies {
-    implementation("com.github.<github-user>:compose-docking-system:<tag>")
+    implementation("com.github.TalbotGooday:compose-docking-system:1.0.0")
 }
 ```
+
+For another version use any release tag or commit hash (see [releases](https://github.com/TalbotGooday/compose-docking-system/releases)).
+`google()` stays for the Compose/AndroidX artifacts your app already pulls in.
 
 ### Locally
 
@@ -52,7 +60,7 @@ dependencies {
 
 ```kotlin
 repositories { mavenLocal() }
-dependencies { implementation("com.fivesky.docking:docking:0.1.0") }
+dependencies { implementation("com.fivesky.docking:docking:1.0.0") }
 ```
 
 The library brings `material3` and `kotlinx-serialization-json` along; your app supplies

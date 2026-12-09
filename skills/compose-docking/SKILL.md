@@ -10,7 +10,8 @@ Full reference: the repository README.
 
 ## Integration steps
 
-1. **Dependency.** Add the library (JitPack `com.github.<user>:compose-docking-system:<tag>` or
+1. **Dependency.** Add the library (JitPack: repository `maven { url = uri("https://jitpack.io") }` in `settings.gradle.kts`, dependency
+   `com.github.TalbotGooday:compose-docking-system:<tag>`; or
    `mavenLocal()` + `com.fivesky.docking:docking:<version>`). The app must already use
    `compose.desktop.currentOs` and Material 3. Requires Kotlin 2.1+, Compose 1.7+, JDK 17.
 

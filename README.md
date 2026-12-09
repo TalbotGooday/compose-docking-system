@@ -1,5 +1,7 @@
 # Compose Docking System
 
+![Demo workspace: explorer and structure on the left, editor in the center, live layout JSON and changes on the right, terminal and problems below, Find in files floating over the editor](sample/screenshot.png)
+
 IDE-style docking workspace for **Compose Desktop** (Kotlin/JVM). Describe your panels once; users
 drag them between five zones, stack them, resize, float, slide them out, pin the whole workspace —
 and the layout is saved for them.
@@ -82,7 +84,8 @@ fun Workspace() {
 }
 ```
 
-Run the full sample: `./gradlew :sample:run`.
+Run the full demo (a small IDE: explorer, structure, editor, live layout JSON, changes, terminal,
+problems, a floating Find window and a slide-out help sheet): `./gradlew :sample:run`.
 
 ## Concepts
 
@@ -191,6 +194,7 @@ typography — wrap it in your `MaterialTheme`.
 ```bash
 ./gradlew :docking:test     # model tests
 ./gradlew :sample:run       # demo app
+./gradlew :sample:screenshot  # re-render sample/screenshot.png headlessly
 ```
 
 ## License

@@ -14,7 +14,8 @@ Instructions for AI agents (and humans) changing **this library**. For using it 
   - `DockPersistence.kt` — `DockHostState`, `rememberDockHostState`, `DockLayoutStore`, JSON helpers.
   - `DockStrings.kt` — all user-visible text (English + Ukrainian).
 - `docking/src/test` — model tests (`./gradlew :docking:test`).
-- `sample/` — demo app (`./gradlew :sample:run`).
+- `sample/` — demo app (`./gradlew :sample:run`). `sample/screenshot.png` is the README image;
+  re-render it with `./gradlew :sample:screenshot` after visible UI changes.
 
 ## Rules
 

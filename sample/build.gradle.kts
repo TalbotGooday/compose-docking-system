@@ -19,3 +19,10 @@ compose.desktop {
         mainClass = "com.fivesky.docking.sample.MainKt"
     }
 }
+
+// Regenerates sample/screenshot.png (used by the README) without opening a window.
+tasks.register<JavaExec>("screenshot") {
+    classpath = sourceSets["main"].runtimeClasspath
+    mainClass.set("com.fivesky.docking.sample.ScreenshotKt")
+    args(project.file("screenshot.png").absolutePath)
+}

@@ -15,7 +15,8 @@ Instructions for AI agents (and humans) changing **this library**. For using it 
   - `DockStrings.kt` — all user-visible text (English + Ukrainian).
 - `docking/src/test` — model tests (`./gradlew :docking:test`).
 - `sample/` — demo app (`./gradlew :sample:run`). `sample/screenshot.png` is the README image;
-  re-render it with `./gradlew :sample:screenshot` after visible UI changes.
+  re-render it with `./gradlew :sample:screenshot` after visible UI changes; `sample/docking.gif` with
+  `./gradlew :sample:recording` (needs ffmpeg; the scripted coordinates in `Recording.kt` assume the default layout).
 
 ## Rules
 

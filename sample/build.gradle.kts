@@ -26,3 +26,10 @@ tasks.register<JavaExec>("screenshot") {
     mainClass.set("com.fivesky.docking.sample.ScreenshotKt")
     args(project.file("screenshot.png").absolutePath)
 }
+
+// Regenerates sample/docking.gif (README): scripted drags rendered headlessly. Needs ffmpeg on PATH.
+tasks.register<JavaExec>("recording") {
+    classpath = sourceSets["main"].runtimeClasspath
+    mainClass.set("com.fivesky.docking.sample.RecordingKt")
+    args(project.file("docking.gif").absolutePath)
+}

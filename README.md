@@ -18,6 +18,10 @@ and the layout is saved for them.
 - **Persistence**: pluggable `DockLayoutStore`, a JSON file store included; or save JSON yourself.
 - **i18n**: English and Ukrainian built in, every text overridable.
 
+Dragging panels between zones, widening an edge and resetting the layout (the JSON on the right is the saved layout, live):
+
+![Panels dragged between zones: Changes to the bottom, Terminal to the top, Explorer to the right, then the layout is reset](sample/docking.gif)
+
 ## Installation
 
 Requirements: Kotlin 2.1+, Compose Multiplatform 1.7+ (desktop), JDK 17.
@@ -195,6 +199,7 @@ typography — wrap it in your `MaterialTheme`.
 ./gradlew :docking:test     # model tests
 ./gradlew :sample:run       # demo app
 ./gradlew :sample:screenshot  # re-render sample/screenshot.png headlessly
+./gradlew :sample:recording   # re-record sample/docking.gif (needs ffmpeg)
 ```
 
 ## License
